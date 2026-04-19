@@ -19,7 +19,7 @@ public class server {
             }
 
             System.out.println("Received from client: " + message);
-            output.println("Server: " + message);
+            output.println("Server recieved the message: " + message);
         }
 
         socket.close();

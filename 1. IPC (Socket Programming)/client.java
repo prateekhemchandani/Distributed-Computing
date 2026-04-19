@@ -11,11 +11,6 @@ public class client {
 
         String message;
 
-        // while(!(message = sc.nextLine()).equals("exit")){
-        //     output.println(message);
-        //     System.out.println(input.readLine());
-        // }
-
         while(!(message = sc.nextLine()).equals("exit")){
             output.println(message);
             System.out.println(input.readLine());
